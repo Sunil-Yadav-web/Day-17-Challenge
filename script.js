@@ -263,7 +263,7 @@ function betweenNumbers(input, input2) {
   let result = ''
   function recursiveBuild(start, end) {
     if (start + 1 >= end) return
-    result += start + 1
+    result += start + 1 + " "
     recursiveBuild(start + 1, end)
   }
   recursiveBuild(num, num2)
